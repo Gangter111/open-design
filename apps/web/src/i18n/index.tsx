@@ -11,6 +11,7 @@ import {
 } from 'react';
 import { de } from './locales/de';
 import { en } from './locales/en';
+import { vi } from './locales/vi';
 import { id } from './locales/id';
 import { esES } from './locales/es-ES';
 import { fa } from './locales/fa';
@@ -35,6 +36,7 @@ type DictKey = keyof Dict;
 
 const DICTS: Record<Locale, Dict> = {
   'en': en,
+  'vi': vi,
   'id': id,
   'de': de,
   'zh-CN': zhCN,
